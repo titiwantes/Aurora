@@ -58,7 +58,7 @@ export function HudWindow({ title, children, hidden = false, defaultOpen, classN
           onPointerUp={endDrag} onPointerCancel={endDrag}>
           <PanelTitle className="flex-1" style={{ color: 'var(--text-primary)' }}>{title}</PanelTitle>
           <Button variant="GHOST" size="SM" className="px-1.5" aria-expanded={open}
-            aria-label={open ? `Réduire ${title}` : `Agrandir ${title}`} onClick={() => setOpen(!open)}>
+            aria-label={open ? `Collapse ${title}` : `Expand ${title}`} onClick={() => setOpen(!open)}>
             {open ? <Minus size={14} /> : <Plus size={14} />}
           </Button>
         </PanelHeader>
