@@ -16,8 +16,9 @@ export function CountryWindow({ id }: { id: string | null }) {
     <div className="pointer-events-none absolute top-12 left-0 p-4 lg:p-5">
       <HudWindow title={name} hidden={!id} defaultOpen className="w-44 sm:w-52">
         <div className="-my-2 text-xs">
-          <p>{capital || '—'}</p>
-          <p style={{ color: 'var(--text-muted)' }}>{population ? `${compact.format(population)} people` : '—'}</p>
+          {capital && <p>{capital}</p>}
+          {population && <p style={{ color: 'var(--text-muted)' }}>{compact.format(population)} people</p>}
+          {!capital && !population && <p style={{ color: 'var(--text-muted)' }}>No data</p>}
         </div>
       </HudWindow>
     </div>

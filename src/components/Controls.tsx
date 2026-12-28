@@ -30,18 +30,16 @@ interface Props {
 export function Controls({ distance, onDistance, onShield }: Props) {
   const altitude = km.format(altitudeKm(distance))
   return (
-    <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col gap-3 p-4 sm:left-auto lg:p-5">
-      <HudWindow title="Distance">
-        <Readout value={altitude} unit="km" note="altitude" />
-        <Slider aria-label="Distance" aria-valuetext={`${altitude} km`} min={Math.log(MIN_DISTANCE)} max={Math.log(MAX_DISTANCE)}
-          step={0.01} value={[Math.log(distance)]} onValueChange={([v]) => onDistance(Math.exp(v))} />
-        <div className="mt-4 grid grid-cols-3 gap-2">
-          {DISTANCES.map((d) => (
-            <Button key={d.label} size="SM" className="px-1" onClick={() => onDistance(d.value)}>{d.label}</Button>
-          ))}
-          <Button size="SM" className="px-1" onClick={onShield}>Shield</Button>
-        </div>
-      </HudWindow>
-    </div>
+    <HudWindow title="Distance">
+      <Readout value={altitude} unit="km" note="altitude" />
+      <Slider aria-label="Distance" aria-valuetext={`${altitude} km`} min={Math.log(MIN_DISTANCE)} max={Math.log(MAX_DISTANCE)}
+        step={0.01} value={[Math.log(distance)]} onValueChange={([v]) => onDistance(Math.exp(v))} />
+      <div className="mt-4 grid grid-cols-3 gap-2">
+        {DISTANCES.map((d) => (
+          <Button key={d.label} size="SM" className="px-1" onClick={() => onDistance(d.value)}>{d.label}</Button>
+        ))}
+        <Button size="SM" className="px-1" onClick={onShield}>Shield</Button>
+      </div>
+    </HudWindow>
   )
 }
