@@ -4,8 +4,8 @@ Real-time 3D space weather viewer. Live NOAA SWPC data drives the solar wind, th
 
 Built with React, Three.js (React Three Fiber) and Vite.
 
+![Aurora demo](assets/demo.gif)
+
 ![Aurora oval over North America](assets/Screenshot%20From%202026-12-28%2005-54-32.png)
 
 ![Magnetopause and solar wind](assets/Screenshot%20From%202026-12-28%2005-54-10.png)
-
-[▶ Demo video](assets/Screencast%20From%202026-12-28%2005-55-22.webm)
