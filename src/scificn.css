@@ -132,7 +132,7 @@
 /* ============================================================
    BASE RESET
    ============================================================ */
-/* Dans une couche, pour que les utilitaires Tailwind gardent la priorité. */
+/* Layered so Tailwind utilities win. */
 @layer base {
 *,
 *::before,
