@@ -11,8 +11,8 @@ const MIN_STREAKS = 600
 const STREAKS_PER_DENSITY = 700
 const RADIUS = 4
 const SUNWARD = new Vector3(1, 0, 0)
-const CALM = new Color('#6DC3BB')
-const STORM = new Color('#ff5a1f')
+const CALM = new Color('#9fb8e8')
+const STORM = new Color('#ff3d5a')
 
 function makeSeeds() {
   const seeds = new Float32Array(MAX_STREAKS * 6)
@@ -25,7 +25,7 @@ function makeSeeds() {
   return { seeds, tails }
 }
 
-export function SolarWindFlow({ now, wind }: { now: Date; wind: SolarWind }) {
+export function SolarWindFlow({ now, wind, still }: { now: Date; wind: SolarWind; still: boolean }) {
   const { seeds, tails } = useMemo(makeSeeds, [])
   const uniforms = useMemo(() => ({
     uTravel: { value: 0 }, uNose: { value: 2 }, uStreak: { value: 0.25 }, uColor: { value: CALM.clone() },
@@ -35,7 +35,6 @@ export function SolarWindFlow({ now, wind }: { now: Date; wind: SolarWind }) {
   const group = useRef<Group>(null)
   const geometry = useRef<BufferGeometry>(null)
   const material = useRef<ShaderMaterial>(null)
-  const still = useMemo(() => matchMedia('(prefers-reduced-motion: reduce)').matches, [])
 
   useEffect(() => {
     const sun = subsolarPoint(now)

@@ -1,4 +1,3 @@
-// Flow along +X → -X, pushed around a paraboloid magnetopause
 export const windVert = /* glsl */ `
 uniform float uTravel; uniform float uNose; uniform float uStreak;
 attribute vec3 aSeed; attribute float aTail;

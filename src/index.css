@@ -3,8 +3,20 @@
 @import './scificn.css';
 
 :root {
-  --text-muted: #97978a;
+  --color-green: #8f66ff;
+  --background: #06050f;
+  --surface: #0c0a1c;
+  --surface-raised: #15102f;
+  --border: #4a27c4;
+  --border-active: #8f66ff;
+  --text-primary: #8f66ff;
+  --text-secondary: #e6e2ff;
+  --text-muted: #9b95c4;
+  --accent-primary: #8f66ff;
+  --glow-green: 0 0 10px #6b2dffaa, 0 0 28px #6b2dff66;
+  --text-glow-green: 0 0 5px #6b2dff, 0 0 14px #6b2dff, 0 0 34px #3d1fffcc;
 }
+::selection { background: #8f66ff; color: #06050f; }
 button:focus-visible { outline: 1px solid var(--color-green); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

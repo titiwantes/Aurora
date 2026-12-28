@@ -67,9 +67,9 @@ export function Countries({ world, active, onActive }: Props) {
 
   return (
     <group>
-      <Lines points={world.coasts} color="#6DC3BB" opacity={0.75} />
-      <Lines points={world.borders} color="#6DC3BB" opacity={0.3} />
-      {active && outline.length > 0 && <Line key={active} points={outline} segments color="#00ed3f" lineWidth={2} />}
+      <Lines points={world.coasts} color="#a9c8ff" opacity={0.55} />
+      <Lines points={world.borders} color="#a9c8ff" opacity={0.18} />
+      {active && outline.length > 0 && <Line key={active} points={outline} segments color="#f4f7ff" lineWidth={2} />}
     </group>
   )
 }

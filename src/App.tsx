@@ -1,11 +1,19 @@
 import { useState } from 'react'
+import { AlertsWindow } from '@/components/AlertsWindow'
+import { AuroraWindow } from '@/components/AuroraWindow'
 import { Controls } from '@/components/Controls'
 import { CountryWindow } from '@/components/CountryWindow'
 import Globe from '@/components/Globe'
+import { KpWindow } from '@/components/KpWindow'
+import { MagneticWindow } from '@/components/MagneticWindow'
+import { ShieldWindow } from '@/components/ShieldWindow'
 import { SolarWindWindow } from '@/components/SolarWindWindow'
 import type { View } from '@/components/Rig'
 import { subsolarPoint, toXYZ } from '@/lib/astro'
-import { useSolarWind } from '@/lib/solar-wind'
+import { loadActivity } from '@/lib/activity'
+import { loadAurora } from '@/lib/aurora'
+import { loadSolarWind } from '@/lib/solar-wind'
+import { useLive } from '@/lib/use-live'
 import {useNow} from '@/lib/use-now'
 import { DEFAULT_DISTANCE, SHIELD_DISTANCE } from '@/lib/view'
 
@@ -13,7 +21,9 @@ const START: View = { dir: toXYZ(35, -10), dist: DEFAULT_DISTANCE }
 
 export default function App() {
   const now = useNow()
-  const { wind, failed } = useSolarWind()
+  const wind = useLive(loadSolarWind, 60e3)
+  const aurora = useLive(loadAurora, 5 * 60e3)
+  const activity = useLive(loadActivity, 5 * 60e3)
   const [view, setView] = useState(START)
   const [distance, setDistance] = useState(DEFAULT_DISTANCE)
   const [country, setCountry] = useState<string | null>(null)
@@ -23,12 +33,23 @@ export default function App() {
   return (
     <main className="relative h-dvh overflow-hidden">
       <Globe now={now} view={view} distance={distance} onDistance={setDistance}
-        wind={wind} country={country} onCountry={setCountry} />
+        wind={wind.data} aurora={aurora.data} country={country} onCountry={setCountry} />
       <h1 className="pointer-events-none absolute top-0 left-0 p-4 text-xl lg:p-5"
         style={{ color: 'var(--color-green)', textShadow: 'var(--text-glow-green)' }}>AURORA</h1>
       <CountryWindow id={country} />
-      <SolarWindWindow wind={wind} failed={failed} />
-      <Controls distance={distance} onDistance={setDistance} onShield={showShield} />
+      <div className="pointer-events-none absolute top-12 right-0 flex flex-col gap-3 p-4 lg:p-5">
+        <SolarWindWindow wind={wind} />
+        <MagneticWindow wind={wind} />
+        <AuroraWindow aurora={aurora} />
+      </div>
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col gap-3 p-4 sm:flex-row sm:items-end sm:justify-between lg:p-5">
+        <div className="grid grid-cols-3 items-end gap-2 sm:flex sm:flex-col sm:items-start sm:gap-3">
+          <ShieldWindow wind={wind} />
+          <KpWindow activity={activity} />
+          <AlertsWindow activity={activity} />
+        </div>
+        <Controls distance={distance} onDistance={setDistance} onShield={showShield} />
+      </div>
     </main>
   )
 }
