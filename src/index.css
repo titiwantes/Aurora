@@ -1,1 +1,11 @@
-@import "tailwindcss";
+@import '@fontsource/ibm-plex-mono/latin-400.css';
+@import '@fontsource/ibm-plex-mono/latin-600.css';
+@import './scificn.css';
+
+:root {
+  --text-muted: #97978a;
+}
+button:focus-visible { outline: 1px solid var(--color-green); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
