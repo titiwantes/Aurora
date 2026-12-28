@@ -5,9 +5,17 @@ import { Panel, PanelContent, PanelHeader, PanelTitle } from '@/components/ui/pa
 
 const MARGIN = 8
 
-export function HudWindow({ title, children }: { title: string; children: ReactNode }) {
+interface Props {
+  title: string
+  children: ReactNode
+  hidden?: boolean
+  defaultOpen?: boolean
+  className?: string
+}
+
+export function HudWindow({ title, children, hidden = false, defaultOpen, className = 'w-full sm:w-72' }: Props) {
   // Collapsed on small screens
-  const [open, setOpen] = useState(() => matchMedia('(min-width: 640px)').matches)
+  const [open, setOpen] = useState(() => defaultOpen ?? matchMedia('(min-width: 640px)').matches)
   const [pos, setPos] = useState({ x: 0, y: 0 })
   const root = useRef<HTMLElement>(null)
   const drag = useRef<{ x: number; y: number } | null>(null)
@@ -15,7 +23,7 @@ export function HudWindow({ title, children }: { title: string; children: ReactN
   // Keeps the window on screen
   const moveBy = (dx: number, dy: number) => {
     const r = root.current?.getBoundingClientRect()
-    if (!r) return
+    if (!r?.width) return
     const cx = Math.max(MARGIN - r.left, Math.min(dx, innerWidth - MARGIN - r.right))
     const cy = Math.max(MARGIN - r.top, Math.min(dy, innerHeight - MARGIN - r.bottom))
     if (cx || cy) setPos((p) => ({ x: p.x + cx, y: p.y + cy }))
@@ -26,7 +34,7 @@ export function HudWindow({ title, children }: { title: string; children: ReactN
     keepVisible()
     addEventListener('resize', keepVisible)
     return () => removeEventListener('resize', keepVisible)
-  }, [open])
+  }, [open, hidden, title])
 
   const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0 || (e.target as Element).closest('button')) return
@@ -42,7 +50,7 @@ export function HudWindow({ title, children }: { title: string; children: ReactN
   const endDrag = () => { drag.current = null }
 
   return (
-    <section ref={root} aria-label={title} className="pointer-events-auto w-full sm:w-72"
+    <section ref={root} hidden={hidden} aria-label={title} className={`pointer-events-auto ${className}`}
       style={{ transform: `translate(${pos.x}px, ${pos.y}px)` }}>
       <Panel className="scanlines">
         <PanelHeader className="cursor-grab touch-none select-none active:cursor-grabbing"

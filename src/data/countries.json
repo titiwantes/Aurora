@@ -1,0 +1,1252 @@
+{
+ "100": {
+  "name": "Bulgarie",
+  "capital": "Sofia",
+  "population": 6430284
+ },
+ "104": {
+  "name": "Birmanie",
+  "capital": "Naypyidaw",
+  "population": 54850648
+ },
+ "108": {
+  "name": "Burundi",
+  "capital": "Gitega",
+  "population": 14390003
+ },
+ "112": {
+  "name": "Biélorussie",
+  "capital": "Minsk",
+  "population": 9082690
+ },
+ "116": {
+  "name": "Cambodge",
+  "capital": "Phnom Penh",
+  "population": 17847982
+ },
+ "120": {
+  "name": "Cameroun",
+  "capital": "Yaoundé",
+  "population": 29879337
+ },
+ "124": {
+  "name": "Canada",
+  "capital": "Ottawa",
+  "population": 41651653
+ },
+ "132": {
+  "name": "Îles du Cap-Vert",
+  "capital": "Praia",
+  "population": 527326
+ },
+ "136": {
+  "name": "Îles Caïmans",
+  "capital": "George Town",
+  "population": 75844
+ },
+ "140": {
+  "name": "République centrafricaine",
+  "capital": "Bangui",
+  "population": 5513282
+ },
+ "144": {
+  "name": "Sri Lanka",
+  "capital": "Colombo",
+  "population": 21756000
+ },
+ "148": {
+  "name": "Tchad",
+  "capital": "N'Djaména",
+  "population": 21003705
+ },
+ "152": {
+  "name": "Chili",
+  "capital": "Santiago",
+  "population": 19859921
+ },
+ "156": {
+  "name": "Chine",
+  "capital": "Pékin",
+  "population": 1406585000
+ },
+ "158": {
+  "name": "Taïwan",
+  "capital": "Taipei",
+  "population": null
+ },
+ "162": {
+  "name": "Île Christmas",
+  "capital": "Flying Fish Cove",
+  "population": null
+ },
+ "166": {
+  "name": "Îles Cocos",
+  "capital": "West Island",
+  "population": null
+ },
+ "170": {
+  "name": "Colombie",
+  "capital": "Bogotá",
+  "population": 53425635
+ },
+ "174": {
+  "name": "Comores",
+  "capital": "Moroni",
+  "population": 882847
+ },
+ "175": {
+  "name": "Mayotte",
+  "capital": "Mamoudzou",
+  "population": null
+ },
+ "178": {
+  "name": "Congo",
+  "capital": "Brazzaville",
+  "population": 6484437
+ },
+ "180": {
+  "name": "Congo (Rép. dém.)",
+  "capital": "Kinshasa",
+  "population": 112832473
+ },
+ "184": {
+  "name": "Îles Cook",
+  "capital": "Avarua",
+  "population": null
+ },
+ "188": {
+  "name": "Costa Rica",
+  "capital": "San José",
+  "population": 5152950
+ },
+ "191": {
+  "name": "Croatie",
+  "capital": "Zagreb",
+  "population": 3874993
+ },
+ "192": {
+  "name": "Cuba",
+  "capital": "La Havane",
+  "population": 10937203
+ },
+ "196": {
+  "name": "Chypre",
+  "capital": "Nicosie",
+  "population": 1370754
+ },
+ "203": {
+  "name": "Tchéquie",
+  "capital": "Prague",
+  "population": 10912670
+ },
+ "204": {
+  "name": "Bénin",
+  "capital": "Porto-Novo",
+  "population": 14814460
+ },
+ "208": {
+  "name": "Danemark",
+  "capital": "Copenhague",
+  "population": 6009169
+ },
+ "212": {
+  "name": "Dominique",
+  "capital": "Roseau",
+  "population": 65871
+ },
+ "214": {
+  "name": "République dominicaine",
+  "capital": "Saint-Domingue",
+  "population": 11520487
+ },
+ "218": {
+  "name": "Équateur",
+  "capital": "Quito",
+  "population": 18289896
+ },
+ "222": {
+  "name": "Salvador",
+  "capital": "San Salvador",
+  "population": 6365503
+ },
+ "226": {
+  "name": "Guinée équatoriale",
+  "capital": "Malabo",
+  "population": 1938431
+ },
+ "231": {
+  "name": "Éthiopie",
+  "capital": "Addis-Abeba",
+  "population": 135472051
+ },
+ "232": {
+  "name": "Érythrée",
+  "capital": "Asmara",
+  "population": 3607003
+ },
+ "233": {
+  "name": "Estonie",
+  "capital": "Tallinn",
+  "population": 1365370
+ },
+ "234": {
+  "name": "Îles Féroé",
+  "capital": "Tórshavn",
+  "population": 54862
+ },
+ "238": {
+  "name": "Îles Malouines",
+  "capital": "Stanley",
+  "population": null
+ },
+ "239": {
+  "name": "Géorgie du Sud-et-les Îles Sandwich du Sud",
+  "capital": "King Edward Point",
+  "population": null
+ },
+ "242": {
+  "name": "Fidji",
+  "capital": "Suva",
+  "population": 933154
+ },
+ "246": {
+  "name": "Finlande",
+  "capital": "Helsinki",
+  "population": 5644426
+ },
+ "248": {
+  "name": "Ahvenanmaa",
+  "capital": "Mariehamn",
+  "population": null
+ },
+ "250": {
+  "name": "France",
+  "capital": "Paris",
+  "population": 68997455
+ },
+ "254": {
+  "name": "Guyane",
+  "capital": "Cayenne",
+  "population": null
+ },
+ "258": {
+  "name": "Polynésie française",
+  "capital": "Papeetē",
+  "population": 282465
+ },
+ "260": {
+  "name": "Terres australes et antarctiques françaises",
+  "capital": "Port-aux-Français",
+  "population": null
+ },
+ "262": {
+  "name": "Djibouti",
+  "capital": "Djibouti",
+  "population": 1184076
+ },
+ "266": {
+  "name": "Gabon",
+  "capital": "Libreville",
+  "population": 2593130
+ },
+ "268": {
+  "name": "Géorgie",
+  "capital": "Tbilissi",
+  "population": 3935766
+ },
+ "270": {
+  "name": "Gambie",
+  "capital": "Banjul",
+  "population": 2822093
+ },
+ "275": {
+  "name": "Palestine",
+  "capital": "Ramallah",
+  "population": 5413596
+ },
+ "276": {
+  "name": "Allemagne",
+  "capital": "Berlin",
+  "population": 83522129
+ },
+ "288": {
+  "name": "Ghana",
+  "capital": "Accra",
+  "population": 35064272
+ },
+ "292": {
+  "name": "Gibraltar",
+  "capital": "Gibraltar",
+  "population": 40126
+ },
+ "296": {
+  "name": "Kiribati",
+  "capital": "South Tarawa",
+  "population": 136488
+ },
+ "300": {
+  "name": "Grèce",
+  "capital": "Athènes",
+  "population": 10369461
+ },
+ "304": {
+  "name": "Groenland",
+  "capital": "Nuuk",
+  "population": 56831
+ },
+ "308": {
+  "name": "Grenade",
+  "capital": "St. George's",
+  "population": 117303
+ },
+ "312": {
+  "name": "Guadeloupe",
+  "capital": "Basse-Terre",
+  "population": null
+ },
+ "316": {
+  "name": "Guam",
+  "capital": "Hagåtña",
+  "population": 168999
+ },
+ "320": {
+  "name": "Guatemala",
+  "capital": "Guatemala",
+  "population": 18687881
+ },
+ "324": {
+  "name": "Guinée",
+  "capital": "Conakry",
+  "population": 15099727
+ },
+ "328": {
+  "name": "Guyana",
+  "capital": "Georgetown",
+  "population": 835986
+ },
+ "332": {
+  "name": "Haïti",
+  "capital": "Port-au-Prince",
+  "population": 11906095
+ },
+ "334": {
+  "name": "Îles Heard-et-MacDonald",
+  "capital": "",
+  "population": null
+ },
+ "336": {
+  "name": "Cité du Vatican",
+  "capital": "Cité du Vatican",
+  "population": null
+ },
+ "340": {
+  "name": "Honduras",
+  "capital": "Tegucigalpa",
+  "population": 11005850
+ },
+ "344": {
+  "name": "Hong Kong",
+  "capital": "Hong Kong",
+  "population": 7498900
+ },
+ "348": {
+  "name": "Hongrie",
+  "capital": "Budapest",
+  "population": 9513965
+ },
+ "352": {
+  "name": "Islande",
+  "capital": "Reykjavik",
+  "population": 391884
+ },
+ "356": {
+  "name": "Inde",
+  "capital": "New Delhi",
+  "population": 1463865525
+ },
+ "360": {
+  "name": "Indonésie",
+  "capital": "Jakarta",
+  "population": 285721236
+ },
+ "364": {
+  "name": "Iran",
+  "capital": "Téhéran",
+  "population": 92417681
+ },
+ "368": {
+  "name": "Irak",
+  "capital": "Bagdad",
+  "population": 47020774
+ },
+ "372": {
+  "name": "Irlande",
+  "capital": "Dublin",
+  "population": 5475422
+ },
+ "376": {
+  "name": "Israël",
+  "capital": "Jérusalem",
+  "population": 10122800
+ },
+ "380": {
+  "name": "Italie",
+  "capital": "Rome",
+  "population": 58943146
+ },
+ "384": {
+  "name": "Côte d'Ivoire",
+  "capital": "Yamoussoukro",
+  "population": 32711547
+ },
+ "388": {
+  "name": "Jamaïque",
+  "capital": "Kingston",
+  "population": 2837077
+ },
+ "392": {
+  "name": "Japon",
+  "capital": "Tokyo",
+  "population": 123366734
+ },
+ "398": {
+  "name": "Kazakhstan",
+  "capital": "Astana",
+  "population": 20843754
+ },
+ "400": {
+  "name": "Jordanie",
+  "capital": "Amman",
+  "population": 11520684
+ },
+ "404": {
+  "name": "Kenya",
+  "capital": "Nairobi",
+  "population": 57532493
+ },
+ "408": {
+  "name": "Corée du Nord",
+  "capital": "Pyongyang",
+  "population": 26571036
+ },
+ "410": {
+  "name": "Corée du Sud",
+  "capital": "Séoul",
+  "population": 51684564
+ },
+ "414": {
+  "name": "Koweït",
+  "capital": "Koweït",
+  "population": 4865298
+ },
+ "417": {
+  "name": "Kirghizistan",
+  "capital": "Bichkek",
+  "population": 7343064
+ },
+ "418": {
+  "name": "Laos",
+  "capital": "Vientiane",
+  "population": 7873046
+ },
+ "422": {
+  "name": "Liban",
+  "capital": "Beyrouth",
+  "population": 5849421
+ },
+ "426": {
+  "name": "Lesotho",
+  "capital": "Maseru",
+  "population": 2363325
+ },
+ "428": {
+  "name": "Lettonie",
+  "capital": "Riga",
+  "population": 1852831
+ },
+ "430": {
+  "name": "Liberia",
+  "capital": "Monrovia",
+  "population": 5731206
+ },
+ "434": {
+  "name": "Libye",
+  "capital": "Tripoli",
+  "population": 7458555
+ },
+ "438": {
+  "name": "Liechtenstein",
+  "capital": "Vaduz",
+  "population": 41057
+ },
+ "440": {
+  "name": "Lituanie",
+  "capital": "Vilnius",
+  "population": 2889128
+ },
+ "442": {
+  "name": "Luxembourg",
+  "capital": "Luxembourg",
+  "population": 686466
+ },
+ "446": {
+  "name": "Macao",
+  "capital": "",
+  "population": 685900
+ },
+ "450": {
+  "name": "Madagascar",
+  "capital": "Antananarivo",
+  "population": 32740678
+ },
+ "454": {
+  "name": "Malawi",
+  "capital": "Lilongwe",
+  "population": 22216120
+ },
+ "458": {
+  "name": "Malaisie",
+  "capital": "Kuala Lumpur",
+  "population": 35977838
+ },
+ "462": {
+  "name": "Maldives",
+  "capital": "Malé",
+  "population": 529676
+ },
+ "466": {
+  "name": "Mali",
+  "capital": "Bamako",
+  "population": 25198821
+ },
+ "470": {
+  "name": "Malte",
+  "capital": "La Valette",
+  "population": 581252
+ },
+ "474": {
+  "name": "Martinique",
+  "capital": "Fort-de-France",
+  "population": null
+ },
+ "478": {
+  "name": "Mauritanie",
+  "capital": "Nouakchott",
+  "population": 5315065
+ },
+ "480": {
+  "name": "Île Maurice",
+  "capital": "Port Louis",
+  "population": 1243741
+ },
+ "484": {
+  "name": "Mexique",
+  "capital": "Mexico",
+  "population": 131946900
+ },
+ "492": {
+  "name": "Monaco",
+  "capital": "Monaco",
+  "population": 38341
+ },
+ "496": {
+  "name": "Mongolie",
+  "capital": "Oulan-Bator",
+  "population": 3572835
+ },
+ "498": {
+  "name": "Moldavie",
+  "capital": "Chișinău",
+  "population": 2377108
+ },
+ "499": {
+  "name": "Monténégro",
+  "capital": "Podgorica",
+  "population": 623115
+ },
+ "500": {
+  "name": "Montserrat",
+  "capital": "Plymouth",
+  "population": null
+ },
+ "504": {
+  "name": "Maroc",
+  "capital": "Rabat",
+  "population": 38430770
+ },
+ "508": {
+  "name": "Mozambique",
+  "capital": "Maputo",
+  "population": 35631653
+ },
+ "512": {
+  "name": "Oman",
+  "capital": "Mascate",
+  "population": 5494691
+ },
+ "516": {
+  "name": "Namibie",
+  "capital": "Windhoek",
+  "population": 3092816
+ },
+ "520": {
+  "name": "Nauru",
+  "capital": "Yaren",
+  "population": 12025
+ },
+ "524": {
+  "name": "Népal",
+  "capital": "Katmandou",
+  "population": 29618118
+ },
+ "528": {
+  "name": "Pays-Bas",
+  "capital": "Amsterdam",
+  "population": 18087118
+ },
+ "531": {
+  "name": "Curaçao",
+  "capital": "Willemstad",
+  "population": 157060
+ },
+ "533": {
+  "name": "Aruba",
+  "capital": "Oranjestad",
+  "population": 109545
+ },
+ "534": {
+  "name": "Saint-Martin",
+  "capital": "Philipsburg",
+  "population": 43923
+ },
+ "535": {
+  "name": "Pays-Bas caribéens",
+  "capital": "Kralendijk, Oranjestad, The Bottom",
+  "population": null
+ },
+ "540": {
+  "name": "Nouvelle-Calédonie",
+  "capital": "Nouméa",
+  "population": 295333
+ },
+ "548": {
+  "name": "Vanuatu",
+  "capital": "Port-Vila",
+  "population": 335169
+ },
+ "554": {
+  "name": "Nouvelle-Zélande",
+  "capital": "Wellington",
+  "population": 5324700
+ },
+ "558": {
+  "name": "Nicaragua",
+  "capital": "Managua",
+  "population": 7007502
+ },
+ "562": {
+  "name": "Niger",
+  "capital": "Niamey",
+  "population": 27917831
+ },
+ "566": {
+  "name": "Nigéria",
+  "capital": "Abuja",
+  "population": 237527782
+ },
+ "570": {
+  "name": "Niue",
+  "capital": "Alofi",
+  "population": null
+ },
+ "574": {
+  "name": "Île Norfolk",
+  "capital": "Kingston",
+  "population": null
+ },
+ "578": {
+  "name": "Norvège",
+  "capital": "Oslo",
+  "population": 5610870
+ },
+ "580": {
+  "name": "Îles Mariannes du Nord",
+  "capital": "Saipan",
+  "population": 43541
+ },
+ "581": {
+  "name": "Îles mineures éloignées des États-Unis",
+  "capital": "",
+  "population": null
+ },
+ "583": {
+  "name": "Micronésie",
+  "capital": "Palikir",
+  "population": 113683
+ },
+ "584": {
+  "name": "Îles Marshall",
+  "capital": "Majuro",
+  "population": 36282
+ },
+ "585": {
+  "name": "Palaos (Palau)",
+  "capital": "Ngerulmud",
+  "population": 17663
+ },
+ "586": {
+  "name": "Pakistan",
+  "capital": "Islamabad",
+  "population": 255219554
+ },
+ "591": {
+  "name": "Panama",
+  "capital": "Panama",
+  "population": 4571189
+ },
+ "598": {
+  "name": "Papouasie-Nouvelle-Guinée",
+  "capital": "Port Moresby",
+  "population": 10762817
+ },
+ "600": {
+  "name": "Paraguay",
+  "capital": "Asunción",
+  "population": 7013078
+ },
+ "604": {
+  "name": "Pérou",
+  "capital": "Lima",
+  "population": 34576665
+ },
+ "608": {
+  "name": "Philippines",
+  "capital": "Manille",
+  "population": 116786962
+ },
+ "612": {
+  "name": "Îles Pitcairn",
+  "capital": "Adamstown",
+  "population": null
+ },
+ "616": {
+  "name": "Pologne",
+  "capital": "Varsovie",
+  "population": 36415130
+ },
+ "620": {
+  "name": "Portugal",
+  "capital": "Lisbonne",
+  "population": 11405627
+ },
+ "624": {
+  "name": "Guinée-Bissau",
+  "capital": "Bissau",
+  "population": 2249515
+ },
+ "626": {
+  "name": "Timor oriental",
+  "capital": "Dili",
+  "population": 1418517
+ },
+ "630": {
+  "name": "Porto Rico",
+  "capital": "San Juan",
+  "population": 3184835
+ },
+ "634": {
+  "name": "Qatar",
+  "capital": "Doha",
+  "population": 2873401
+ },
+ "638": {
+  "name": "Réunion",
+  "capital": "Saint-Denis",
+  "population": null
+ },
+ "642": {
+  "name": "Roumanie",
+  "capital": "Bucarest",
+  "population": 19042237
+ },
+ "643": {
+  "name": "Russie",
+  "capital": "Moscou",
+  "population": 143513328
+ },
+ "646": {
+  "name": "Rwanda",
+  "capital": "Kigali",
+  "population": 14569341
+ },
+ "652": {
+  "name": "Saint-Barthélemy",
+  "capital": "Gustavia",
+  "population": null
+ },
+ "654": {
+  "name": "Sainte-Hélène, Ascension et Tristan da Cunha",
+  "capital": "Jamestown",
+  "population": null
+ },
+ "659": {
+  "name": "Saint-Christophe-et-Niévès",
+  "capital": "Basseterre",
+  "population": 46922
+ },
+ "660": {
+  "name": "Anguilla",
+  "capital": "The Valley",
+  "population": null
+ },
+ "662": {
+  "name": "Sainte-Lucie",
+  "capital": "Castries",
+  "population": 180149
+ },
+ "663": {
+  "name": "Saint-Martin",
+  "capital": "Marigot",
+  "population": 24941
+ },
+ "666": {
+  "name": "Saint-Pierre-et-Miquelon",
+  "capital": "Saint-Pierre",
+  "population": null
+ },
+ "670": {
+  "name": "Saint-Vincent-et-les-Grenadines",
+  "capital": "Kingstown",
+  "population": 99924
+ },
+ "674": {
+  "name": "Saint-Marin",
+  "capital": "Saint-Marin",
+  "population": 34109
+ },
+ "678": {
+  "name": "São Tomé et Príncipe",
+  "capital": "São Tomé",
+  "population": 240254
+ },
+ "682": {
+  "name": "Arabie Saoudite",
+  "capital": "Riyad",
+  "population": 36973555
+ },
+ "686": {
+  "name": "Sénégal",
+  "capital": "Dakar",
+  "population": 18931966
+ },
+ "688": {
+  "name": "Serbie",
+  "capital": "Belgrade",
+  "population": 6549901
+ },
+ "690": {
+  "name": "Seychelles",
+  "capital": "Victoria",
+  "population": 122730
+ },
+ "694": {
+  "name": "Sierra Leone",
+  "capital": "Freetown",
+  "population": 8819794
+ },
+ "702": {
+  "name": "Singapour",
+  "capital": "Singapour",
+  "population": 6111175
+ },
+ "703": {
+  "name": "Slovaquie",
+  "capital": "Bratislava",
+  "population": 5414429
+ },
+ "704": {
+  "name": "Viêt Nam",
+  "capital": "Hanoï",
+  "population": 101598527
+ },
+ "705": {
+  "name": "Slovénie",
+  "capital": "Ljubljana",
+  "population": 2132979
+ },
+ "706": {
+  "name": "Somalie",
+  "capital": "Mogadiscio",
+  "population": 19654739
+ },
+ "710": {
+  "name": "Afrique du Sud",
+  "capital": "Pretoria, Le Cap, Bloemfontein",
+  "population": 64747319
+ },
+ "716": {
+  "name": "Zimbabwe",
+  "capital": "Harare",
+  "population": 16950795
+ },
+ "724": {
+  "name": "Espagne",
+  "capital": "Madrid",
+  "population": 49359198
+ },
+ "728": {
+  "name": "Soudan du Sud",
+  "capital": "Juba",
+  "population": 12188788
+ },
+ "729": {
+  "name": "Soudan",
+  "capital": "Khartoum",
+  "population": 51662147
+ },
+ "732": {
+  "name": "Sahara Occidental",
+  "capital": "Laâyoune",
+  "population": null
+ },
+ "740": {
+  "name": "Surinam",
+  "capital": "Paramaribo",
+  "population": 639850
+ },
+ "744": {
+  "name": "Svalbard et Jan Mayen",
+  "capital": "Longyearbyen",
+  "population": null
+ },
+ "748": {
+  "name": "Swaziland",
+  "capital": "Lobamba",
+  "population": 1256174
+ },
+ "752": {
+  "name": "Suède",
+  "capital": "Stockholm",
+  "population": 10596620
+ },
+ "756": {
+  "name": "Suisse",
+  "capital": "Berne",
+  "population": 9087659
+ },
+ "760": {
+  "name": "Syrie",
+  "capital": "Damas",
+  "population": 25731836
+ },
+ "762": {
+  "name": "Tadjikistan",
+  "capital": "Douchanbé",
+  "population": 10786734
+ },
+ "764": {
+  "name": "Thaïlande",
+  "capital": "Bangkok",
+  "population": 71619863
+ },
+ "768": {
+  "name": "Togo",
+  "capital": "Lomé",
+  "population": 8591626
+ },
+ "772": {
+  "name": "Tokelau",
+  "capital": "Fakaofo",
+  "population": null
+ },
+ "776": {
+  "name": "Tonga",
+  "capital": "Nuku'alofa",
+  "population": 103742
+ },
+ "780": {
+  "name": "Trinité-et-Tobago",
+  "capital": "Port-d'Espagne",
+  "population": 1367764
+ },
+ "784": {
+  "name": "Émirats arabes unis",
+  "capital": "Abou Dabi",
+  "population": 11513149
+ },
+ "788": {
+  "name": "Tunisie",
+  "capital": "Tunis",
+  "population": 12348573
+ },
+ "792": {
+  "name": "Turquie",
+  "capital": "Ankara",
+  "population": 85878556
+ },
+ "795": {
+  "name": "Turkménistan",
+  "capital": "Achgabat",
+  "population": 7618847
+ },
+ "796": {
+  "name": "Îles Turques-et-Caïques",
+  "capital": "Cockburn Town",
+  "population": 46855
+ },
+ "798": {
+  "name": "Tuvalu",
+  "capital": "Funafuti",
+  "population": 9492
+ },
+ "800": {
+  "name": "Ouganda",
+  "capital": "Kampala",
+  "population": 51384894
+ },
+ "804": {
+  "name": "Ukraine",
+  "capital": "Kiev",
+  "population": 38980376
+ },
+ "807": {
+  "name": "Macédoine du Nord",
+  "capital": "Skopje",
+  "population": 1820509
+ },
+ "818": {
+  "name": "Égypte",
+  "capital": "Le Caire",
+  "population": 118365995
+ },
+ "826": {
+  "name": "Royaume-Uni",
+  "capital": "Londres",
+  "population": 69502000
+ },
+ "831": {
+  "name": "Guernesey",
+  "capital": "St. Peter Port",
+  "population": null
+ },
+ "832": {
+  "name": "Jersey",
+  "capital": "Saint Helier",
+  "population": null
+ },
+ "833": {
+  "name": "Île de Man",
+  "capital": "Douglas",
+  "population": 84118
+ },
+ "834": {
+  "name": "Tanzanie",
+  "capital": "Dodoma",
+  "population": 70545865
+ },
+ "840": {
+  "name": "États-Unis",
+  "capital": "Washington",
+  "population": 341784857
+ },
+ "850": {
+  "name": "Îles Vierges des États-Unis",
+  "capital": "Charlotte Amalie",
+  "population": 103792
+ },
+ "854": {
+  "name": "Burkina Faso",
+  "capital": "Ouagadougou",
+  "population": 24074580
+ },
+ "858": {
+  "name": "Uruguay",
+  "capital": "Montevideo",
+  "population": 3384688
+ },
+ "860": {
+  "name": "Ouzbékistan",
+  "capital": "Tachkent",
+  "population": 37053428
+ },
+ "862": {
+  "name": "Venezuela",
+  "capital": "Caracas",
+  "population": 28516896
+ },
+ "876": {
+  "name": "Wallis-et-Futuna",
+  "capital": "Mata-Utu",
+  "population": null
+ },
+ "882": {
+  "name": "Samoa",
+  "capital": "Apia",
+  "population": 219306
+ },
+ "887": {
+  "name": "Yémen",
+  "capital": "Sanaa",
+  "population": 41773878
+ },
+ "894": {
+  "name": "Zambie",
+  "capital": "Lusaka",
+  "population": 21913874
+ },
+ "004": {
+  "name": "Afghanistan",
+  "capital": "Kaboul",
+  "population": 43844111
+ },
+ "024": {
+  "name": "Angola",
+  "capital": "Luanda",
+  "population": 39040039
+ },
+ "008": {
+  "name": "Albanie",
+  "capital": "Tirana",
+  "population": 2349622
+ },
+ "020": {
+  "name": "Andorre",
+  "capital": "Andorre-la-Vieille",
+  "population": 82904
+ },
+ "032": {
+  "name": "Argentine",
+  "capital": "Buenos Aires",
+  "population": 45851378
+ },
+ "051": {
+  "name": "Arménie",
+  "capital": "Erevan",
+  "population": 3086600
+ },
+ "016": {
+  "name": "Samoa américaines",
+  "capital": "Pago Pago",
+  "population": 46029
+ },
+ "010": {
+  "name": "Antarctique",
+  "capital": "",
+  "population": null
+ },
+ "028": {
+  "name": "Antigua-et-Barbuda",
+  "capital": "Saint John's",
+  "population": 94209
+ },
+ "036": {
+  "name": "Australie",
+  "capital": "Canberra",
+  "population": 27611026
+ },
+ "040": {
+  "name": "Autriche",
+  "capital": "Vienne",
+  "population": 9206585
+ },
+ "031": {
+  "name": "Azerbaïdjan",
+  "capital": "Bakou",
+  "population": 10243620
+ },
+ "056": {
+  "name": "Belgique",
+  "capital": "Bruxelles",
+  "population": 11919402
+ },
+ "050": {
+  "name": "Bangladesh",
+  "capital": "Dacca",
+  "population": 175686899
+ },
+ "048": {
+  "name": "Bahreïn",
+  "capital": "Manama",
+  "population": 1603260
+ },
+ "044": {
+  "name": "Bahamas",
+  "capital": "Nassau",
+  "population": 403033
+ },
+ "070": {
+  "name": "Bosnie-Herzégovine",
+  "capital": "Sarajevo",
+  "population": 3140095
+ },
+ "084": {
+  "name": "Belize",
+  "capital": "Belmopan",
+  "population": 422924
+ },
+ "060": {
+  "name": "Bermudes",
+  "capital": "Hamilton",
+  "population": 64555
+ },
+ "068": {
+  "name": "Bolivie",
+  "capital": "Sucre",
+  "population": 12581843
+ },
+ "076": {
+  "name": "Brésil",
+  "capital": "Brasília",
+  "population": 212812405
+ },
+ "052": {
+  "name": "Barbade",
+  "capital": "Bridgetown",
+  "population": 282623
+ },
+ "096": {
+  "name": "Brunei",
+  "capital": "Bandar Seri Begawan",
+  "population": 466330
+ },
+ "064": {
+  "name": "Bhoutan",
+  "capital": "Thimphou",
+  "population": 796682
+ },
+ "074": {
+  "name": "Île Bouvet",
+  "capital": "",
+  "population": null
+ },
+ "072": {
+  "name": "Botswana",
+  "capital": "Gaborone",
+  "population": 2562122
+ },
+ "012": {
+  "name": "Algérie",
+  "capital": "Alger",
+  "population": 47435312
+ },
+ "086": {
+  "name": "Territoire britannique de l'océan Indien",
+  "capital": "Diego Garcia",
+  "population": null
+ },
+ "Kosovo": {
+  "name": "Kosovo",
+  "capital": "Pristina",
+  "population": 1583956
+ },
+ "090": {
+  "name": "Îles Salomon",
+  "capital": "Honiara",
+  "population": 838645
+ },
+ "092": {
+  "name": "Îles Vierges britanniques",
+  "capital": "Road Town",
+  "population": 39732
+ }
+}
