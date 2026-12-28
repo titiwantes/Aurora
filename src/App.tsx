@@ -1,18 +1,21 @@
-import { OrbitControls } from '@react-three/drei'
-import { Canvas } from '@react-three/fiber'
+import { useState } from 'react'
+import { Controls } from '@/components/Controls'
+import Globe from '@/components/Globe'
+import {useNow} from '@/lib/use-now'
+import { DEFAULT_DISTANCE, DEFAULT_SPEED } from '@/lib/view'
 
 export default function App() {
+  const now = useNow()
+  const [distance, setDistance] = useState(DEFAULT_DISTANCE)
+  const [speed, setSpeed] = useState(DEFAULT_SPEED)
+  const [rotating, setRotating] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches)
   return (
-    <main className="h-dvh bg-black">
-      <Canvas camera={{ position: [0, 0, 3] }}>
-        <ambientLight intensity={0.3} />
-        <directionalLight position={[3, 2, 2]} intensity={2} />
-        <mesh>
-          <sphereGeometry args={[1, 64, 64]} />
-          <meshStandardMaterial color="#2a6f7a" />
-        </mesh>
-        <OrbitControls />
-      </Canvas>
+    <main className="relative h-dvh overflow-hidden">
+      <Globe now={now} distance={distance} onDistance={setDistance} speed={rotating ? speed : 0} />
+      <h1 className="pointer-events-none absolute top-0 left-0 p-4 text-xl lg:p-5"
+        style={{ color: 'var(--color-green)', textShadow: 'var(--text-glow-green)' }}>AURORA</h1>
+      <Controls distance={distance} onDistance={setDistance} speed={speed} onSpeed={setSpeed}
+        rotating={rotating} onRotating={setRotating} />
     </main>
   )
 }
