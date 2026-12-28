@@ -10,10 +10,9 @@ const COUNTRIES = data as Record<string, Country>
 
 // Map areas missing from the dataset
 const NAMES: Record<string, string> = {
-  Somaliland: 'Somaliland',
-  'N. Cyprus': 'Chypre du Nord',
-  'Indian Ocean Ter.': "Territoires de l'océan Indien",
-  'Siachen Glacier': 'Glacier de Siachen',
+  'N. Cyprus': 'Northern Cyprus',
+  'Indian Ocean Ter.': 'Indian Ocean Territories',
+  'Siachen Glacier': 'Siachen Glacier',
 }
 
 export function findCountry(id: string): Partial<Country> & { name: string } {

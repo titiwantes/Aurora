@@ -2,12 +2,12 @@ const EARTH_RADIUS_KM = 6371
 
 // Earth radii from the globe's center
 export const MIN_DISTANCE = 1.35
-export const MAX_DISTANCE = 7
+export const MAX_DISTANCE = 12
+export const SHIELD_DISTANCE = 8
 export const DEFAULT_DISTANCE = 3.1
 
-// Degrees per second, positive = eastward
-export const DEFAULT_SPEED = 2.1
-export const MAX_SPEED = 20
+// Degrees per second: one turn per sidereal day
+export const EARTH_SPIN = 360 / 86164.1
 
 export function altitudeKm(distance: number): number {
   return (distance - 1) * EARTH_RADIUS_KM

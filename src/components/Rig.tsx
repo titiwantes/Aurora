@@ -3,7 +3,7 @@ import { OrbitControls } from '@react-three/drei'
 import { useFrame, useThree } from '@react-three/fiber'
 import { Vector3 } from 'three'
 import type { OrbitControls as Controls } from 'three-stdlib'
-import { MAX_DISTANCE, MIN_DISTANCE } from '@/lib/view'
+import { EARTH_SPIN, MAX_DISTANCE, MIN_DISTANCE } from '@/lib/view'
 
 export interface View {
   dir: [number, number, number]
@@ -14,10 +14,9 @@ interface Props {
   view: View
   distance: number
   onDistance: (distance: number) => void
-  speed: number // deg/s
 }
 
-export function Rig({ view, distance, onDistance, speed }: Props) {
+export function Rig({ view, distance, onDistance }: Props) {
   const { camera, size } = useThree()
   const ctl = useRef<Controls>(null)
   const goalDir = useRef<Vector3 | null>(null)
@@ -68,9 +67,9 @@ export function Rig({ view, distance, onDistance, speed }: Props) {
     }
 
     // OrbitControls turns 0.1° × autoRotateSpeed per frame
-    controls.autoRotateSpeed = goalDir.current ? 0 : speed * Math.min(dt, 0.1) * 10
+    controls.autoRotateSpeed = goalDir.current ? 0 : EARTH_SPIN * dt * 10
   })
 
   return <OrbitControls ref={ctl} enablePan={false} minDistance={MIN_DISTANCE} maxDistance={MAX_DISTANCE} rotateSpeed={0.5}
-    autoRotate={speed !== 0} onStart={() => { goalDir.current = null; goalDist.current = null }} />
+    autoRotate onStart={() => { goalDir.current = null; goalDist.current = null }} />
 }
