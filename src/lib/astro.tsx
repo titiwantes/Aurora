@@ -5,6 +5,10 @@ export function toXYZ(lat: number, lon: number, r = 1): [number, number, number]
   return [r * c * Math.cos(lon * RAD), r * Math.sin(lat * RAD), -r * c * Math.sin(lon * RAD)]
 }
 
+export function toLatLon(x: number, y: number, z: number): { lat: number; lon: number } {
+  return { lat: Math.asin(y / Math.hypot(x, y, z)) / RAD, lon: Math.atan2(-z, x) / RAD }
+}
+
 export function subsolarPoint(date: Date): { lat: number; lon: number } {
   const d = date.getTime() / 86400000 + 2440587.5 - 2451545
   const g = (357.529 + 0.98560028 * d) * RAD
