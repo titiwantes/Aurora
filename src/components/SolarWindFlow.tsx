@@ -3,6 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, BufferGeometry, Color, Group, ShaderMaterial, Vector3 } from 'three'
 import { subsolarPoint, toXYZ } from '@/lib/astro'
 import { standoff, type SolarWind } from '@/lib/solar-wind'
+import { STILL } from '@/lib/view'
 import { Shield } from './Shield'
 import { windFrag, windVert } from './solar-wind-shader'
 
@@ -25,7 +26,7 @@ function makeSeeds() {
   return { seeds, tails }
 }
 
-export function SolarWindFlow({ now, wind, still }: { now: Date; wind: SolarWind; still: boolean }) {
+export function SolarWindFlow({ now, wind }: { now: Date; wind: SolarWind }) {
   const { seeds, tails } = useMemo(makeSeeds, [])
   const uniforms = useMemo(() => ({
     uTravel: { value: 0 }, uNose: { value: 2 }, uStreak: { value: 0.25 }, uColor: { value: CALM.clone() },
@@ -51,7 +52,7 @@ export function SolarWindFlow({ now, wind, still }: { now: Date; wind: SolarWind
   }, [wind, nose])
 
   useFrame((_, dt) => {
-    if (!still) material.current!.uniforms.uTravel.value += (wind.speed / 400) * Math.min(dt, 0.1)
+    if (!STILL) material.current!.uniforms.uTravel.value += (wind.speed / 400) * Math.min(dt, 0.1)
   })
 
   return (

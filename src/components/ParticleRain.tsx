@@ -3,7 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, Color, ShaderMaterial, Vector3 } from 'three'
 import { toXYZ } from '@/lib/astro'
 import { sampleFootpoints } from '@/lib/aurora'
-import { PARTICLE_COLOR } from '@/lib/view'
+import { PARTICLE_COLOR, STILL } from '@/lib/view'
 import { rainFrag, rainVert } from './aurora-shader'
 
 const MAX_STREAKS = 6000
@@ -13,7 +13,7 @@ const DEFAULT_POWER = 40
 const FALL_RATE = 0.35
 const GEOMAGNETIC_POLE = toXYZ(80.8, -72.8)
 
-export function ParticleRain({ grid, power, still }: { grid: Uint8Array; power: number | null; still: boolean }) {
+export function ParticleRain({ grid, power }: { grid: Uint8Array; power: number | null }) {
   const count = Math.round(Math.min(MAX_STREAKS, Math.max(MIN_STREAKS, (power ?? DEFAULT_POWER) * STREAKS_PER_GW)))
   const { feet, phases, tails } = useMemo(() => {
     const points = sampleFootpoints(grid, count)
@@ -33,7 +33,7 @@ export function ParticleRain({ grid, power, still }: { grid: Uint8Array; power: 
     uTime: { value: 0 }, uPole: { value: new Vector3(...GEOMAGNETIC_POLE) }, uColor: { value: new Color(PARTICLE_COLOR) },
   }), [])
   const material = useRef<ShaderMaterial>(null)
-  useFrame((_, dt) => { if (!still) material.current!.uniforms.uTime.value += FALL_RATE * Math.min(dt, 0.1) })
+  useFrame((_, dt) => { if (!STILL) material.current!.uniforms.uTime.value += FALL_RATE * Math.min(dt, 0.1) })
 
   if (!grid.some(Boolean)) return null
   return (

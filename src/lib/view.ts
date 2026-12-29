@@ -13,6 +13,8 @@ export const PARTICLE_COLOR = '#ffc765'
 // Degrees per second: one turn per sidereal day
 export const EARTH_SPIN = 360 / 86164.1
 
+export const STILL = matchMedia('(prefers-reduced-motion: reduce)').matches
+
 export function altitudeKm(distance: number): number {
   return (distance - 1) * EARTH_RADIUS_KM
 }
