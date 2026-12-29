@@ -14,13 +14,11 @@ import { loadActivity } from '@/lib/activity'
 import { loadAurora } from '@/lib/aurora'
 import { loadSolarWind } from '@/lib/solar-wind'
 import { useLive } from '@/lib/use-live'
-import {useNow} from '@/lib/use-now'
 import { DEFAULT_DISTANCE, SHIELD_DISTANCE } from '@/lib/view'
 
 const START: View = { dir: toXYZ(35, -10), dist: DEFAULT_DISTANCE }
 
 export default function App() {
-  const now = useNow()
   const wind = useLive(loadSolarWind, 60e3)
   const aurora = useLive(loadAurora, 5 * 60e3)
   const activity = useLive(loadActivity, 5 * 60e3)
@@ -32,7 +30,7 @@ export default function App() {
     setView({ dir: toXYZ(15, subsolarPoint(new Date()).lon + 90), dist: SHIELD_DISTANCE })
   return (
     <main className="relative h-dvh overflow-hidden">
-      <Globe now={now} view={view} distance={distance} onDistance={setDistance}
+      <Globe view={view} distance={distance} onDistance={setDistance}
         wind={wind.data} aurora={aurora.data} country={country} onCountry={setCountry} />
       <h1 className="pointer-events-none absolute top-0 left-0 p-4 text-xl lg:p-5"
         style={{ color: 'var(--color-green)', textShadow: 'var(--text-glow-green)' }}>AURORA</h1>

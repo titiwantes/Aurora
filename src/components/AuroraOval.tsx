@@ -2,7 +2,7 @@ import { useEffect, useMemo } from 'react'
 import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, Color, Data3DTexture, DataTexture, LinearFilter, RedFormat, RepeatWrapping, ShaderMaterial } from 'three'
 import { GRID_HEIGHT, GRID_WIDTH } from '@/lib/aurora'
-import { AURORA_COLOR, AURORA_TOP_COLOR } from '@/lib/view'
+import { AURORA_COLOR, AURORA_TOP_COLOR, STILL } from '@/lib/view'
 import { auroraFrag, auroraVert } from './aurora-shader'
 
 const LAYERS = 5
@@ -44,7 +44,7 @@ function makeLayers() {
   return { shared, materials }
 }
 
-export function AuroraOval({ grid, still }: { grid: Uint8Array; still: boolean }) {
+export function AuroraOval({ grid }: { grid: Uint8Array }) {
   const { shared, materials } = useMemo(makeLayers, [])
   useEffect(() => () => {
     materials.forEach((m) => m.dispose())
@@ -55,7 +55,7 @@ export function AuroraOval({ grid, still }: { grid: Uint8Array; still: boolean }
     shared.uGrid.value = texture
     return () => texture.dispose()
   }, [grid, shared])
-  useFrame((_, dt) => { if (!still) shared.uTime.value += Math.min(dt, 0.1) })
+  useFrame((_, dt) => { if (!STILL) shared.uTime.value += Math.min(dt, 0.1) })
 
   return materials.flatMap((material, i) => [0, Math.PI - CAP].map((start) => (
     <mesh key={`${i}-${start}`} material={material}>
