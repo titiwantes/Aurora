@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { AdditiveBlending, Color, DoubleSide, ShaderMaterial } from 'three'
-import { shieldFrag, shieldVert } from './shield-shader'
+import { shieldFrag, shieldVert } from '@/components/shaders/shield'
 
 export function Shield({ nose }: { nose: number }) {
   const uniforms = useMemo(() => ({ uNose: { value: 2 }, uColor: { value: new Color('#6a7dff') } }), [])

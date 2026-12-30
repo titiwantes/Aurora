@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { AdditiveBlending, BackSide, ShaderMaterial, Vector3, type Texture } from 'three'
 import { subsolarPoint, toXYZ } from '@/lib/astro'
-import { earthFrag, earthVert, haloFrag } from './earth-shader'
+import { earthFrag, earthVert, haloFrag } from '@/components/shaders/earth'
 
 export function Earth({ now, land }: { now: Date; land: Texture | null }) {
   const uniforms = useMemo(() => ({ uSun: { value: new Vector3(1, 0, 0) }, uLand: { value: null as Texture | null } }), [])

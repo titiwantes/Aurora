@@ -4,7 +4,7 @@ import { AdditiveBlending, Color, ShaderMaterial, Vector3 } from 'three'
 import { GEOMAGNETIC_POLE } from '@/lib/astro'
 import { sampleFootpoints } from '@/lib/aurora'
 import { PARTICLE_COLOR, STILL } from '@/lib/view'
-import { rainFrag, rainVert } from './aurora-shader'
+import { rainFrag, rainVert } from '@/components/shaders/aurora'
 
 const MAX_STREAKS = 6000
 const MIN_STREAKS = 400
