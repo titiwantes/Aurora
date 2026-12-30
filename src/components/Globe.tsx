@@ -2,12 +2,13 @@ import {Canvas} from '@react-three/fiber'
 import { Stars } from '@react-three/drei'
 import { toXYZ } from '@/lib/astro'
 import type { Aurora } from '@/lib/aurora'
-import type { SolarWind } from '@/lib/solar-wind'
+import { drawnNose, type SolarWind } from '@/lib/solar-wind'
 import { useNow } from '@/lib/use-now'
 import { useWorld } from '@/lib/world'
 import { AuroraOval } from './AuroraOval'
 import { Countries } from './Countries'
 import { Earth } from './Earth'
+import { FieldLines } from './FieldLines'
 import { ParticleRain } from './ParticleRain'
 import { Rig, type View } from './Rig'
 import { SolarWindFlow } from './SolarWindFlow'
@@ -33,6 +34,7 @@ export default function Globe({ view, distance, onDistance, wind, aurora, countr
       {world && <Countries world={world} active={country} onActive={onCountry} />}
       {aurora && <AuroraOval grid={aurora.grid} />}
       {aurora && <ParticleRain grid={aurora.grid} power={aurora.power} />}
+      {wind && <FieldLines now={now} nose={drawnNose(wind)} />}
       {wind && <SolarWindFlow now={now} wind={wind} />}
       <Rig view={view} distance={distance} onDistance={onDistance} />
     </Canvas>

@@ -1,7 +1,7 @@
 import { useMemo, useRef } from 'react'
 import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, Color, ShaderMaterial, Vector3 } from 'three'
-import { toXYZ } from '@/lib/astro'
+import { GEOMAGNETIC_POLE } from '@/lib/astro'
 import { sampleFootpoints } from '@/lib/aurora'
 import { PARTICLE_COLOR, STILL } from '@/lib/view'
 import { rainFrag, rainVert } from './aurora-shader'
@@ -11,7 +11,6 @@ const MIN_STREAKS = 400
 const STREAKS_PER_GW = 30
 const DEFAULT_POWER = 40
 const FALL_RATE = 0.35
-const GEOMAGNETIC_POLE = toXYZ(80.8, -72.8)
 
 export function ParticleRain({ grid, power }: { grid: Uint8Array; power: number | null }) {
   const count = Math.round(Math.min(MAX_STREAKS, Math.max(MIN_STREAKS, (power ?? DEFAULT_POWER) * STREAKS_PER_GW)))

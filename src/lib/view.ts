@@ -9,6 +9,7 @@ export const DEFAULT_DISTANCE = 3.1
 export const AURORA_COLOR = '#3dff8f'
 export const AURORA_TOP_COLOR = '#b04dff'
 export const PARTICLE_COLOR = '#ffc765'
+export const FIELD_COLOR = '#4fd8ff'
 
 // Degrees per second: one turn per sidereal day
 export const EARTH_SPIN = 360 / 86164.1
