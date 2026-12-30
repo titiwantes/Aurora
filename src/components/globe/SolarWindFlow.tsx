@@ -5,7 +5,7 @@ import { subsolarPoint, toXYZ } from '@/lib/astro'
 import { drawnNose, type SolarWind } from '@/lib/solar-wind'
 import { STILL } from '@/lib/view'
 import { Shield } from './Shield'
-import { windFrag, windVert } from './solar-wind-shader'
+import { windFrag, windVert } from '@/components/shaders/solar-wind'
 
 const MAX_STREAKS = 10000
 const MIN_STREAKS = 600

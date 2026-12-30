@@ -3,7 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, Color, ShaderMaterial, Vector3 } from 'three'
 import { GEOMAGNETIC_POLE, subsolarPoint, toXYZ } from '@/lib/astro'
 import { FIELD_COLOR, STILL } from '@/lib/view'
-import { fieldFrag, fieldVert } from './field-shader'
+import { fieldFrag, fieldVert } from '@/components/shaders/field'
 
 
 const SHELLS = [1.4, 1.9, 2.8, 4.5, 7]

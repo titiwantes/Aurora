@@ -3,7 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, Color, Data3DTexture, DataTexture, LinearFilter, RedFormat, RepeatWrapping, ShaderMaterial } from 'three'
 import { GRID_HEIGHT, GRID_WIDTH } from '@/lib/aurora'
 import { AURORA_COLOR, AURORA_TOP_COLOR, STILL } from '@/lib/view'
-import { auroraFrag, auroraVert } from './aurora-shader'
+import { auroraFrag, auroraVert } from '@/components/shaders/aurora'
 
 const LAYERS = 5
 const BASE = 1.008
