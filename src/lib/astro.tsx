@@ -5,6 +5,8 @@ export function toXYZ(lat: number, lon: number, r = 1): [number, number, number]
   return [r * c * Math.cos(lon * RAD), r * Math.sin(lat * RAD), -r * c * Math.sin(lon * RAD)]
 }
 
+export const GEOMAGNETIC_POLE = toXYZ(80.8, -72.8)
+
 export function toLatLon(x: number, y: number, z: number): { lat: number; lon: number } {
   return { lat: Math.asin(y / Math.hypot(x, y, z)) / RAD, lon: Math.atan2(-z, x) / RAD }
 }

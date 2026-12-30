@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef } from 'react'
 import { useFrame } from '@react-three/fiber'
 import { AdditiveBlending, BufferGeometry, Color, Group, ShaderMaterial, Vector3 } from 'three'
 import { subsolarPoint, toXYZ } from '@/lib/astro'
-import { standoff, type SolarWind } from '@/lib/solar-wind'
+import { drawnNose, type SolarWind } from '@/lib/solar-wind'
 import { STILL } from '@/lib/view'
 import { Shield } from './Shield'
 import { windFrag, windVert } from './solar-wind-shader'
@@ -31,8 +31,7 @@ export function SolarWindFlow({ now, wind }: { now: Date; wind: SolarWind }) {
   const uniforms = useMemo(() => ({
     uTravel: { value: 0 }, uNose: { value: 2 }, uStreak: { value: 0.25 }, uColor: { value: CALM.clone() },
   }), [])
-  // Schematic scale: 10 Earth radii drawn at 1.9
-  const nose = 1 + standoff(wind) * 0.09
+  const nose = drawnNose(wind)
   const group = useRef<Group>(null)
   const geometry = useRef<BufferGeometry>(null)
   const material = useRef<ShaderMaterial>(null)

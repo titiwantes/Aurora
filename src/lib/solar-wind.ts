@@ -49,6 +49,10 @@ export function standoff(wind: Flow): number {
   return (10.22 + 1.29 * Math.tanh(0.184 * (wind.bz + 8.14))) * Math.max(0.05, pressure(wind)) ** (-1 / 6.6)
 }
 
+export function drawnNose(wind: Flow): number {
+  return 1 + standoff(wind) * 0.09
+}
+
 export async function loadSolarWind(): Promise<SolarWind> {
   const res = await fetchNoaa('products/geospace/propagated-solar-wind-1-hour.json')
   const wind = parseSolarWind(await res.json(), Date.now())
